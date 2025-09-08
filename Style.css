@@ -1,0 +1,85 @@
+h1{
+color: aqua;
+font-size: 40px;
+
+}
+b{
+color: darkslateblue;
+font-family: fantasy;
+}
+.top{background-image: url("photo/winter.png"); 
+
+    
+}
+section{
+    height: 450px;
+}
+body{
+    margin: 0px;
+}
+
+
+.highlight{
+    color: rgb(247, 0, 255);
+}
+.half-width{
+
+width: 40%;
+float: left;
+margin-left: 10px;
+padding-left: 8%;
+}
+.half-width img{
+    float: right;
+    width: 80%;
+    
+    padding-left: 10px;
+    
+}
+.button{
+    text-decoration: none;
+    background-color: rgb(8, 8, 8);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: cyan;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.dream-area{
+    background-image: url("photo/dream.png");
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: 300px;
+    background-position: fixed;
+}
+p{
+    margin-bottom: 30px;
+}
+.dream{
+    width: 40%;
+    float: left;
+    margin-left: 8%;
+    
+}
+.dream img{
+    width: 400px;
+}
+.single{
+    box-shadow: 10px 10px 40px gray;
+    margin-left: 20px;
+    height: 50%;
+    border-radius: 20px;
+}
+.experiences-area{
+    background-image: url("photo/snow.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: right;
+    background-size: 700px;
+}
+
+#full-stack{
+    border-left: 7px;
+   
+}
